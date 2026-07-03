@@ -1,0 +1,14 @@
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\bin\Debug\net10.0\HolaMundoCSharp.exe
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\bin\Debug\net10.0\HolaMundoCSharp.deps.json
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\bin\Debug\net10.0\HolaMundoCSharp.runtimeconfig.json
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\bin\Debug\net10.0\HolaMundoCSharp.dll
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\bin\Debug\net10.0\HolaMundoCSharp.pdb
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\obj\Debug\net10.0\HolaMundoCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\obj\Debug\net10.0\HolaMundoCSharp.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\obj\Debug\net10.0\HolaMundoCSharp.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\obj\Debug\net10.0\HolaMundoCSharp.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\obj\Debug\net10.0\HolaMundoCSharp.dll
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\obj\Debug\net10.0\refint\HolaMundoCSharp.dll
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\obj\Debug\net10.0\HolaMundoCSharp.pdb
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\obj\Debug\net10.0\HolaMundoCSharp.genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Documentos\Proyectos de prueba\HolaMundoCSharp\HolaMundoCSharp\obj\Debug\net10.0\ref\HolaMundoCSharp.dll
